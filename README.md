@@ -33,8 +33,10 @@ Numa busca de emprego, muita coisa se perde: prazo de teste técnico, follow-up,
   <img src="docs/img/03-candidaturas.png" alt="Tabela de candidaturas com empresa, cargo, tipo de vaga, índice de compatibilidade e etapa" width="49%">
 </p>
 <p>
-  <img src="docs/img/04-agenda.png" alt="Agenda com entrevistas, follow-ups, prazos de testes e sessões de estudo" width="49%">
-  <img src="docs/img/05-desenvolvimento-completo.png" alt="Os quatro projetos de estudo com suas tarefas e datas" width="49%">
+  <img src="docs/img/04-agenda.png" alt="Agenda com entrevistas, follow-ups, prazos de testes e sessões de estudo" width="100%">
+</p>
+<p>
+  <img src="docs/img/05-desenvolvimento-completo.png" alt="Os quatro projetos de estudo com suas tarefas e datas" width="100%">
 </p>
 
 ## Objetivos: da vaga dos sonhos ao plano do dia
