@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Tracker</title>
+  <link rel="icon" href="img/app.ico">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#030365">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sticky" id="sticky">
+  <header class="top">
+    <div class="brand"><img src="img/avatar-pixel-64.png" alt="">Job Tracker</div>
+    <div class="gstate" id="gstate" aria-live="polite"></div>
+    <div class="agentstate" id="agentstate" aria-live="polite" hidden></div>
+    <div class="agentstate" id="updstate" aria-live="polite" hidden></div>
+    <button id="btn-prompt" title="Abre o terminal do agente para conversar com ele (se já estiver rodando, traz a janela para a frente)">Abrir prompt</button>
+    <button class="primary" id="btn-run" title="Confira o login nos 3 sites na tela Resumo">Atualização diária</button>
+  </header>
+  <nav class="tabs" aria-label="Telas">
+    <a href="#resumo">Resumo</a>
+    <a href="#vagas">Vagas do dia</a>
+    <a href="#candidaturas">Candidaturas</a>
+    <a href="#pendencias">Pendências</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#entrevistas">Entrevistas</a>
+    <a href="#desenvolvimento">Desenvolvimento</a>
+    <a href="#config">Configurações</a>
+  </nav>
+  </div>
+  <main id="view" tabindex="-1"></main>
+  <div class="toast px mist" id="toast" role="status" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

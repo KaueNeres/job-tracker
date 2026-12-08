@@ -1,0 +1,15 @@
+{
+  "port": 5180,
+  "agentDir": "C:\\caminho\\da\\pasta\\do\\agente",
+  "backupDir": "C:\\caminho\\do\\backup",
+  "companySitesFile": "C:\\caminho\\para\\sites-de-empresas.md",
+  "loginSites": [
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/login" },
+    { "id": "gupy", "label": "Gupy", "url": "https://login.gupy.io/candidates/signin" },
+    { "id": "indeed", "label": "Indeed", "url": "https://secure.indeed.com/auth" }
+  ],
+  "loginChecklist": { "date": null, "done": [] },
+  "planFiles": [
+    "C:\\caminho\\para\\plano-de-estudos.md"
+  ]
+}

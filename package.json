@@ -1,0 +1,11 @@
+{
+  "name": "job-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Acompanhamento pessoal de vagas e estudos, ligado ao agente busca-trampo",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/*.test.js\""
+  }
+}
