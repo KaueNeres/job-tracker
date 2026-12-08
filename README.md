@@ -12,7 +12,8 @@ Numa busca de emprego, muita coisa se perde: prazo de teste técnico, follow-up,
 
 1. mostrasse o funil (em que etapa está cada candidatura);
 2. lembrasse dos prazos no celular, sem eu precisar abrir o app;
-3. transformasse as lacunas das vagas em metas de estudo.
+3. transformasse as lacunas das vagas em metas de estudo;
+4. deixasse claro onde eu quero chegar (vaga dos sonhos e empresas que admiro) e o caminho até lá.
 
 ## O que o app faz
 
@@ -24,7 +25,8 @@ Numa busca de emprego, muita coisa se perde: prazo de teste técnico, follow-up,
 | **Pendências** | Testes, entrevistas, mensagens e follow-ups, com prazo e prioridade |
 | **Agenda** | Próximos 30 dias, com as mesmas cores do Google Calendar |
 | **Entrevistas** | Anotações, perguntas e gravação de áudio (só no computador). Ao finalizar, a candidatura é atualizada |
-| **Desenvolvimento** | Projetos de estudo (viram tarefas no Google Tasks) e planos em Markdown com checkboxes |
+| **Desenvolvimento** | Projetos de estudo (viram tarefas no Google Tasks) e planos em Markdown com checkboxes, como o plano da vaga dos sonhos |
+| **Configurações** | Google, backup e a lista de murais de vagas das empresas favoritas, que o agente confere na busca diária |
 
 <p>
   <img src="docs/img/02-resumo.png" alt="Tela Resumo com números, pendências, gráfico de candidaturas por dia e funil por etapa" width="49%">
@@ -34,6 +36,13 @@ Numa busca de emprego, muita coisa se perde: prazo de teste técnico, follow-up,
   <img src="docs/img/04-agenda.png" alt="Agenda com entrevistas, follow-ups, prazos de testes e sessões de estudo" width="49%">
   <img src="docs/img/05-desenvolvimento-completo.png" alt="Os quatro projetos de estudo com suas tarefas e datas" width="49%">
 </p>
+
+## Objetivos: da vaga dos sonhos ao plano do dia
+
+1. **Onde quero chegar:** escolho a vaga dos sonhos e as empresas que mais admiro. Os murais de vagas dessas empresas entram na lista que o agente confere todos os dias (tela Configurações).
+2. **O que me falta:** o agente compara as vagas com o meu currículo e aponta as lacunas.
+3. **O caminho:** um plano em Markdown com estudos, projetos de portfólio, ajustes no CV, LinkedIn e GitHub, networking e marcos. Cada item é um checkbox com data: `- [ ] tarefa (AAAA-MM-DD)`.
+4. **Execução:** a tela Desenvolvimento lê o plano, marca o que foi feito e transforma um item em lembrete no Google Tasks com um clique ("virar lembrete").
 
 ## Como funciona
 
